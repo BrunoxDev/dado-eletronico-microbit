@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **Micro:bit / Python** · Nível: **Básico**
 
 ## O que é
@@ -12,10 +12,14 @@ Ao sacudir o Micro:bit (ou apertar o botão A), sorteia um número de 1 a 6 e mo
 ## Como rodar
 Abra `dado.py` no editor oficial (python.microbit.org) e envie para a placa, ou use o simulador.
 
-## O que este projeto demonstra
-- Eventos de botão e gesto (shake)
-- Matriz de LEDs com imagens próprias
-- Números aleatórios
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- Detecção de gesto (shake) e botões no Micro:bit
+- Aleatoriedade e desenho na matriz de LEDs
+- Lógica de jogo simples em Python
